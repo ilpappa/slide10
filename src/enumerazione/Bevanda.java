@@ -4,7 +4,7 @@ package enumerazione;
 //le costanti devono essere la prima ria del codice
 //l'ordine in cui le scriviamo determina la posizione
 public enum Bevanda implements InterfaceConsumazione {
-
+//commento github
 	// implicitamente public static final
 	ACQUA("Levissima", "fredda"), CAFFE("caldo"), TE, SUCCO {
 		

@@ -4,7 +4,7 @@ public class Main {
 	
 	public static void main(String[] args) {
 		
-		
+		//Commento github
 		ClasseEsterna ce1 = new ClasseEsterna();
 		ce1.setAttEsterno("Set Attributo Esterno");
 		
